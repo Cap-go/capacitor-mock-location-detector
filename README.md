@@ -172,6 +172,16 @@ await MockLocationDetector.startMonitoring({ intervalMs: 30000 });
 - **Plugin docs URL:** `https://capgo.app/docs/plugins/mock-location-detector/`
 - **Website/docs repo:** `https://github.com/Cap-go/website`
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-app-attest`](https://github.com/Cap-go/capacitor-app-attest) ([docs](https://capgo.app/docs/plugins/app-attest/)) — Simulated GPS location and spoofing developer-tooling detection. Focused on GPS spoofing integrity rather than app/device binary attestation.
+- [`@capgo/capacitor-device-integrity`](https://github.com/Cap-go/capacitor-device-integrity) ([docs](https://capgo.app/docs/plugins/device-integrity/)) — Pair device integrity attestation (`capacitor-device-integrity`) with GPS spoofing detection (`capacitor-mock-location-detector`).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getCapabilities()`](#getcapabilities)
